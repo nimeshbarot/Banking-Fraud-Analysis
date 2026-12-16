@@ -1,0 +1,24 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+python-manager-26.5/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+
+# Large datasets
+*.csv
+*.xlsx
+*.msix
+
+# Power BI large report
+*.pbix

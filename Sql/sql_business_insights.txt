@@ -1,0 +1,66 @@
+# Final Business Insights – SQL Analysis
+
+The SQL analysis of 6,362,620 banking transactions revealed several important patterns in fraudulent activity, transaction behaviour, and fraud detection performance.
+
+1. Overall Fraud Performance
+- Total transactions analysed: **6,362,620**.
+- Fraudulent transactions: **8,213**.
+- Legitimate transactions: **6,354,407**.
+- Overall fraud rate: **0.1291%**.
+- Although fraud represents a small percentage of transactions, the financial value associated with fraudulent transactions is substantial.
+
+2. Fraud by Transaction Type
+- **TRANSFER** had the highest fraud rate at approximately **0.769%**.
+- **CASH_OUT** had a fraud rate of approximately **0.184%**.
+- All identified fraudulent transactions belonged to these two transaction types.
+- TRANSFER and CASH_OUT should therefore receive particular attention in fraud monitoring.
+
+3. Existing Fraud Detection System Performance
+The existing system flag (`isFlaggedFraud`) identified only 16 of the 8,213 fraudulent transactions.
+
+- True Positives: 16
+- False Positives: 0
+- False Negatives: 8,197
+- Precision: 100%
+- Recall: 0.19%
+- F1 Score: 0.39
+
+Business insight:The existing flag had perfect precision in this dataset but extremely low recall. It missed approximately 99.81% of fraudulent transactions, indicating a significant gap in fraud detection coverage.
+
+4. Financial Impact of Fraud
+- Total amount associated with fraudulent transactions: approximately **12.06 billion dataset units**.
+- TRANSFER fraud amount: approximately 6.07 billion.
+- CASH_OUT fraud amount: approximately 5.99 billion.
+- Average fraudulent TRANSFER: approximately 1.48 million.
+- Average fraudulent CASH_OUT: approximately 1.46 million.
+
+Both transaction types contributed substantially to the total fraudulent transaction value.
+
+5. High-Value Transaction Risk
+- Transactions above the IQR-based threshold of 501,719.34 had a fraud rate of approximately **1.14%**.
+- Transactions below or equal to this threshold had a fraud rate of approximately **0.07%**.
+- Very high-value transactions had a fraud rate of approximately **1.14%**, compared with approximately **0.022%** for very low-value transactions.
+
+Business insight:** Higher transaction amounts were associated with higher fraud rates in this dataset. High-value transactions may deserve additional monitoring.
+
+ 6. Fraud Trends Over Time
+- The highest number of fraudulent transactions occurred at simulated step **212**, with 40 cases.
+- The highest total fraudulent transaction amount occurred at step **387**, reaching approximately 147.24 million across 28 transactions.
+- The highest overall transaction volume occurred at step **19**, with 51,352 transactions.
+
+This indicates that fraud frequency and fraudulent transaction value do not necessarily peak at the same time.
+
+7. Recommended Business Actions
+Based on the analysis, the following actions could help improve fraud monitoring:
+
+1. Prioritise monitoring of TRANSFER and CASH_OUT transactions.
+2. Review high-value transactions using additional risk checks.
+3. Improve fraud detection coverage to reduce missed fraudulent transactions.
+4. Monitor fraud frequency and transaction value separately.
+5. Regularly evaluate fraud detection performance using precision, recall and F1 score.
+
+Conclusion
+
+The SQL analysis identified clear differences in fraud rates across transaction types and transaction amount categories. It also revealed that the existing fraud flag missed most fraudulent transactions. These findings highlight opportunities to improve transaction monitoring and fraud detection coverage.
+
+Dataset limitation:** This project uses the synthetic PaySim dataset. The findings demonstrate analytical patterns within this dataset and should not be treated as confirmed patterns in real banking operations.

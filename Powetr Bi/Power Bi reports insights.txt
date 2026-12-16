@@ -1,0 +1,30 @@
+Page 1 — Banking Fraud Overview
+
+KEY FRAUD INSIGHTS
+
+- Total fraud transactions: 8,213 (0.1291% of all transactions).
+- TRANSFER has the highest fraud rate at 0.7688%.
+- CASH_OUT accounts for 4,116 fraud transactions.
+- The existing system detected only 16 fraud cases and missed 8,197 (99.81%).
+
+
+
+Page 2 — Transaction Analysis
+
+KEY TRANSACTION INSIGHTS
+
+- CASH_OUT has the highest transaction volume: 2.24 million.
+- TRANSFER has the highest total transaction value: 485.29 billion dataset units.
+- TRANSFER has the highest average transaction amount: 910,647 dataset units.
+- Very High amount transactions have a fraud rate of 1.1355%, compared with 0.0216% for Very Low transactions.
+
+
+
+Page 3 — Fraud Detection & Data Quality
+
+KEY DETECTION & DATA QUALITY INSIGHTS
+
+- The existing fraud flag detected only 16 out of 8,213 fraud transactions.
+- 99.81% of labelled fraud transactions were missed by the existing flag.
+- 79.81% of transactions show sender balance mismatches.
+- 99.45% of labelled fraud transactions show matching sender balances.
