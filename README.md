@@ -15,7 +15,7 @@ This project investigates three key business challenges:
 
 The goal was to turn a large transaction dataset into actionable business insights that could support fraud monitoring and operational decision-making.
 
-## 2. What We Solved
+## 2. What I Solved
 
 Using 6.36 million synthetic transactions, the project addressed these challenges:
 
